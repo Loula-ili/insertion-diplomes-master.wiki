@@ -1,0 +1,115 @@
+# Document de cadrage
+
+**Sujet :** Que deviennent les diplômés ? Insertion professionnelle et salaires après un diplôme universitaire en France
+**Groupe :** Ilicia, Yasmina
+
+**Question retenue :** *Comment pourrait-on permettre à un étudiant de licence qui choisit son master de comparer la vitesse d'accès à un emploi stable selon les disciplines ?*
+
+---
+
+## 1. Problème abordé et besoin
+
+Quand un étudiant de licence choisit son master, il sait rarement ce qui l'attend après le diplôme. Le ministère publie pourtant des taux d'emploi à 6, 12, 18, 24 et 30 mois pour chaque master. Mais ces chiffres sont dans de grands tableaux, ou affichés comme un seul chiffre par formation sur Mon Master. On ne voit donc ni **en combien de temps** les diplômés trouvent un emploi stable, ni **comment une discipline se place par rapport aux autres**. Les écarts sont pourtant importants. Dans les masters de sciences, technologies, santé (STS), 70 % des diplômés salariés ont un emploi stable (CDI ou fonction publique) vers 8 mois. En lettres, langues, arts (LLA) et en sciences humaines et sociales (SHS), ce seuil n'est pas atteint au bout de 30 mois. Notre visualisation veut rendre cette **vitesse d'insertion** facile à lire et à comparer.
+
+## 2. Public cible et tâches
+
+**Public principal :** les étudiants de licence (L2-L3) qui choisissent leur master. Ils ne sont pas spécialistes des statistiques.
+
+**Les 3 tâches :**
+1. **Trouver en combien de temps sa discipline atteint 70 % d'emplois stables parmi ses diplômés salariés**, ou voir qu'elle ne l'atteint pas en 30 mois.
+2. **Comparer sa discipline à une autre discipline et à la moyenne des masters**, de 6 à 30 mois.
+3. **Repérer les disciplines qui partent de bas mais progressent le plus** entre 6 et 30 mois.
+
+**Pourquoi ces tâches :** elles répondent au mot « vite » de la question. La tâche 1 mesure un délai, la tâche 3 une progression : un seul taux à un seul moment ne suffirait pas. Elles suivent aussi le parcours de l'étudiant : il situe d'abord sa discipline parmi les autres (tâche 3), puis il regarde la sienne en détail (tâche 1) et la compare à une autre (tâche 2). Enfin, toutes les données nécessaires sont dans InserSup.
+
+## 3. Sources de données
+
+| Source | Intérêt principal | Limites |
+|---|---|---|
+| [**InserSup** (MESR-SIES)](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insersup), édition 2026_S1, masters promotion 2022 | Taux de sortants en emploi stable à 6, 12, 18, 24 et 30 mois, par domaine, discipline et établissement. Nombre de sortants (pour pondérer). Salaires, genre. | Selon la [note méthodologique](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-01/note-m-thodologique-insersup-2025-39129.pdf), l'emploi stable est la part des emplois stables **parmi les salariés** (CDI ou fonction publique), et non parmi tous les diplômés. Les emplois à l'étranger ne sont pas comptés. Les valeurs sont masquées en dessous de 20 sortants. |
+| [**Enquête IP Master** (MESR)](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insertion_professionnelle-master/) | Indicateurs en plus : emplois cadres, temps plein, salaire médian, part d'emplois hors région. | Enquête avec des non-réponses. Seulement 18 et 30 mois. Pas de résultats par sexe. |
+
+**Fusion :** nous ne fusionnons pas les deux sources, car leurs méthodes et leurs délais sont différents. La visualisation repose sur InserSup. L'enquête Master sert seulement à vérifier les résultats à 18 et 30 mois.
+
+**Calculs :** moyenne par discipline pondérée par le nombre de sortants, progression (30 mois − 6 mois), délai pour atteindre 70 % (estimé entre deux mesures).
+
+**Plan de secours :**
+- **Si des valeurs sont masquées pour une discipline :** on passe au niveau du domaine (STS, DEG, LLA, SHS).
+- **Si le taux d'emploi stable seul est trompeur :** il ne dit pas combien de diplômés ont un emploi. Dans ce cas, on affiche aussi le taux d'emploi salarié, disponible aux mêmes délais.
+
+## 4. Travaux connexes et inspirations
+
+1. **Fiches formation de [Mon Master](https://www.monmaster.gouv.fr)**, qui affichent les indicateurs InserSup de chaque mention.
+   - *Points forts :* source officielle, au niveau de la formation, au moment où l'étudiant choisit.
+   - *À améliorer :* un seul chiffre, sans évolution dans le temps ni comparaison entre disciplines.
+2. **[Portail open data du MESR, jeu InserSup](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insersup)**.
+   - *Points forts :* données complètes, filtres par discipline et établissement.
+   - *À améliorer :* pensé pour des analystes. On ne voit pas la courbe de 6 à 30 mois et on ne peut pas comparer deux disciplines côte à côte.
+3. **[Céreq, enquête Génération : débuts de carrière des diplômés de master](https://www.cereq.fr/en/diplomes-master-universitaire-insertion)**.
+   - *Points forts :* analyse détaillée des trajectoires et des écarts entre disciplines.
+   - *À améliorer :* document statique, génération 2017, pas d'interaction.
+
+## 5. Organisation du groupe
+
+- **Communication :** WhatsApp pour s'organiser, Discord pour travailler à distance, GitHub pour le code, le Wiki et le suivi des tâches (issues).
+- **Sessions de travail :** nous nous retrouvons régulièrement chez l'une ou l'autre ou à la bibliothèque. Entre ces séances, chacune avance de son côté.
+- **Rôles :** chacune code et participe à la conception.
+
+| | Ilicia | Yasmina |
+|---|---|---|
+| Nettoyage des données | ✔ | |
+| Développement D3 | vue d'ensemble | vue détail |
+| Design | | ✔ |
+| Documentation | ✔ | ✔ |
+
+## 6. Esquisses initiales
+
+### Étape 1 : questions et vote
+
+![Étape 1 – Ilicia](images/ilicia-etape1.jpg)
+
+![Étape 1 – Yasmina](images/yasmina-etape1.jpg)
+
+### Étape 2 : brainstorming (10 idées)
+
+![Idées 1 et 2 – Courbes d'insertion, barres triées](images/ilicia-idees-1-2.jpg)
+
+![Idées 3 et 4 – Graphique en pente, carte de chaleur](images/ilicia-idees-3-4.jpg)
+
+![Idée 5 – Petits multiples](images/ilicia-idee-5.jpg)
+
+![Vote, idée 6 (course jusqu'à 70 %) et idée 7 (nuage emploi stable × salaire)](images/yasmina-vote-idees-6-7.jpg)
+
+![Idées 8 et 9 – Comparateur de deux disciplines, ma discipline contre la moyenne](images/yasmina-idees-8-9.jpg)
+
+![Idée 10 – Échelle du temps (seuil de 50 %)](images/yasmina-idee-10.jpg)
+
+### Étape 3 : esquisser les données
+
+![Étape 3 – Ce qu'on a, ce qu'on voudrait, ce qu'on peut calculer](images/ilicia-etape3.jpg)
+
+![Étape 3 – Remarque sur l'idée 10 et conclusion](images/ilicia-etape3-suite.jpg)
+
+### Étape 4 : Crazy 8s
+
+![Crazy 8s – Ilicia](images/ilicia-crazy8.jpg)
+
+![Crazy 8s – Yasmina](images/yasmina-crazy8.jpg)
+
+### Étape 5 : les 3 idées retenues
+
+![Étape 5 – Raffiner](images/yasmina-etape5.jpg)
+
+- **A, vue détail :** la courbe de sa discipline, une discipline de comparaison, le seuil de 70 %, les autres disciplines en gris (tâches 1 et 2).
+- **B, départ et arrivée :** un point à 6 mois et un point à 30 mois par discipline, avec la progression (tâche 3).
+- **C, vue d'ensemble :** carte de chaleur des disciplines par délai, avec un contour sur les cases à 70 % ou plus (tâche 3).
+
+Un clic sur une discipline dans B ou C ouvre la vue A.
+
+*Les maquettes A, B et C ci-dessous sont des versions numériques mises au propre.*
+
+![Idée A](images/maquette-A.png)
+
+![Idée B](images/maquette-B.png)
+
+![Idée C](images/maquette-C.png)
