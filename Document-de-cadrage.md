@@ -64,41 +64,35 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 
 ## 6. Esquisses initiales
 
+*Cliquer sur une image pour l'agrandir.*
+
 ### Étape 1 : questions et vote
 
-![Étape 1 – Ilicia](images/ilicia-etape1.jpg)
-
-![Étape 1 – Yasmina](images/yasmina-etape1.jpg)
+<img src="images/ilicia-etape1.jpg" alt="Étape 1 – Ilicia" width="330"> <img src="images/yasmina-etape1.jpg" alt="Étape 1 – Yasmina" width="330">
 
 ### Étape 2 : brainstorming (10 idées)
 
-![Idées 1 et 2 – Courbes d'insertion, barres triées](images/ilicia-idees-1-2.jpg)
+<img src="images/ilicia-idees-1-2.jpg" alt="Idées 1 et 2 – Courbes d’insertion, barres triées" width="560">
 
-![Idées 3 et 4 – Graphique en pente, carte de chaleur](images/ilicia-idees-3-4.jpg)
+<img src="images/ilicia-idees-3-4.jpg" alt="Idées 3 et 4 – Graphique en pente, carte de chaleur" width="560">
 
-![Idée 5 – Petits multiples](images/ilicia-idee-5.jpg)
+<img src="images/ilicia-idee-5.jpg" alt="Idée 5 – Petits multiples" width="270"> <img src="images/yasmina-vote-idees-6-7.jpg" alt="Vote, idées 6 et 7" width="270">
 
-![Vote, idée 6 (course jusqu'à 70 %) et idée 7 (nuage emploi stable × salaire)](images/yasmina-vote-idees-6-7.jpg)
-
-![Idées 8 et 9 – Comparateur de deux disciplines, ma discipline contre la moyenne](images/yasmina-idees-8-9.jpg)
-
-![Idée 10 – Échelle du temps (seuil de 50 %)](images/yasmina-idee-10.jpg)
+<img src="images/yasmina-idees-8-9.jpg" alt="Idées 8 et 9" width="270"> <img src="images/yasmina-idee-10.jpg" alt="Idée 10" width="270">
 
 ### Étape 3 : esquisser les données
 
-![Étape 3 – Ce qu'on a, ce qu'on voudrait, ce qu'on peut calculer](images/ilicia-etape3.jpg)
+<img src="images/ilicia-etape3.jpg" alt="Étape 3 – Ce qu’on a, ce qu’on voudrait, ce qu’on peut calculer" width="330">
 
-![Étape 3 – Remarque sur l'idée 10 et conclusion](images/ilicia-etape3-suite.jpg)
+<img src="images/ilicia-etape3-suite.jpg" alt="Étape 3 – Remarque sur l’idée 10 et conclusion" width="560">
 
 ### Étape 4 : Crazy 8s
 
-![Crazy 8s – Ilicia](images/ilicia-crazy8.jpg)
-
-![Crazy 8s – Yasmina](images/yasmina-crazy8.jpg)
+<img src="images/ilicia-crazy8.jpg" alt="Crazy 8s – Ilicia" width="330"> <img src="images/yasmina-crazy8.jpg" alt="Crazy 8s – Yasmina" width="560">
 
 ### Étape 5 : les 3 idées retenues
 
-![Étape 5 – Raffiner](images/yasmina-etape5.jpg)
+<img src="images/yasmina-etape5.jpg" alt="Étape 5 – Raffiner" width="330">
 
 - **A, vue détail :** la courbe de sa discipline, une discipline de comparaison, le seuil de 70 %, les autres disciplines en gris (tâches 1 et 2).
 - **B, départ et arrivée :** un point à 6 mois et un point à 30 mois par discipline, avec la progression (tâche 3).
@@ -106,10 +100,4 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 
 Un clic sur une discipline dans B ou C ouvre la vue A.
 
-*Les maquettes A, B et C ci-dessous sont des versions numériques mises au propre.*
-
-![Idée A](images/maquette-A.png)
-
-![Idée B](images/maquette-B.png)
-
-![Idée C](images/maquette-C.png)
+**Maquettes A, B et C :** *dessins en cours, ajoutés prochainement.*
