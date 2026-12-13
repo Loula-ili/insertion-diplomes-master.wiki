@@ -76,7 +76,7 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 
 <img src="images/ilicia-idees-3-4.jpg" alt="Idées 3 et 4 – Graphique en pente, carte de chaleur" width="560">
 
-<img src="images/ilicia-idee-5.jpg" alt="Idée 5 – Petits multiples" width="270"> <img src="images/yasmina-vote-idees-6-7.jpg" alt="Vote, idées 6 et 7" width="270">
+<img src="images/ilicia-idee-5.jpg" alt="Idée 5 – Petits multiples" width="270"> <img src="images/yasmina-vote-idees-6-7.jpg" alt="Vote, idée 6 (course jusqu’à 70 %) et idée 7 (nuage emploi stable × salaire, en bas de la feuille)" width="270">
 
 <img src="images/yasmina-idees-8-9.jpg" alt="Idées 8 et 9" width="270"> <img src="images/yasmina-idee-10.jpg" alt="Idée 10" width="270">
 
@@ -84,7 +84,7 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 
 <img src="images/ilicia-etape3.jpg" alt="Étape 3 – Ce qu’on a, ce qu’on voudrait, ce qu’on peut calculer" width="330">
 
-<img src="images/ilicia-etape3-suite.jpg" alt="Étape 3 – Remarque sur l’idée 10 et conclusion" width="560">
+<img src="images/ilicia-etape3-suite.jpg" alt="Étape 3 – Remarque sur l’idée 10 et conclusion" width="420">
 
 ### Étape 4 : Crazy 8s
 
