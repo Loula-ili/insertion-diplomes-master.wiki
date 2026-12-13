@@ -104,4 +104,10 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 
 Un clic sur une discipline dans B ou C ouvre la vue A.
 
-**Maquettes A, B et C :** *dessins en cours, ajoutés prochainement.*
+**Maquettes A, B et C :**
+
+<img src="images/yasmina-idee-A.jpg" alt="Idée A – Mon master : combien de temps pour un emploi stable ?" width="560">
+
+<img src="images/yasmina-idee-B.jpg" alt="Idée B – D’où part chaque discipline et jusqu’où elle monte" width="560">
+
+<img src="images/yasmina-idee-C.jpg" alt="Idée C – Vue d’ensemble : toutes les disciplines, tous les délais" width="330">
