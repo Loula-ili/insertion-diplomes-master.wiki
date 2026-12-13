@@ -55,7 +55,15 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 ## 5. Organisation du groupe
 
 - **Communication :** WhatsApp pour s'organiser, Discord pour travailler à distance, GitHub pour le code, le Wiki et le suivi des tâches (issues).
-- **Sessions de travail :** nous nous retrouvons régulièrement chez l'une ou l'autre ou à la bibliothèque. Entre ces séances, chacune avance de son côté.
+- **Sessions de travail :** une séance commune par semaine, à la bibliothèque ou chez l'une de nous, jusqu'à la soutenance. Entre les séances, chacune avance sur ses issues GitHub ; pendant la séance, on fait le point et on met en commun.
+
+  | Semaine | Objectif |
+  |---|---|
+  | 1 | Données nettoyées (Python) |
+  | 2 | Première version de la vue d'ensemble et de la vue détail (D3) |
+  | 3 | Interactions et design |
+  | 4 | Tests, corrections et mise en ligne sur GitHub Pages |
+
 - **Choix techniques :** D3.js pour la visualisation, préparation des données en Python, site publié avec GitHub Pages.
 - **Rôles :** chacune code et participe à la conception.
 
