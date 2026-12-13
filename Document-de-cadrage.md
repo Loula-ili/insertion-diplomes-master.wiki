@@ -70,13 +70,17 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 
 <img src="images/ilicia-etape1.jpg" alt="Étape 1 – Ilicia" width="330"> <img src="images/yasmina-etape1.jpg" alt="Étape 1 – Yasmina" width="330">
 
+<img src="images/yasmina-vote.jpg" alt="Vote et choix de la question" width="420">
+
 ### Étape 2 : brainstorming (10 idées)
 
 <img src="images/ilicia-idees-1-2.jpg" alt="Idées 1 et 2 – Courbes d’insertion, barres triées" width="560">
 
 <img src="images/ilicia-idees-3-4.jpg" alt="Idées 3 et 4 – Graphique en pente, carte de chaleur" width="560">
 
-<img src="images/ilicia-idee-5.jpg" alt="Idée 5 – Petits multiples" width="270"> <img src="images/yasmina-vote-idees-6-7.jpg" alt="Vote, idée 6 (course jusqu’à 70 %) et idée 7 (nuage emploi stable × salaire, en bas de la feuille)" width="270">
+<img src="images/ilicia-idee-5.jpg" alt="Idée 5 – Petits multiples" width="270">
+
+<img src="images/yasmina-idee-6.jpg" alt="Idée 6 – Course jusqu’à 70 %" width="420"> <img src="images/yasmina-idee-7.jpg" alt="Idée 7 – Nuage emploi stable × salaire" width="420">
 
 <img src="images/yasmina-idees-8-9.jpg" alt="Idées 8 et 9" width="270"> <img src="images/yasmina-idee-10.jpg" alt="Idée 10" width="270">
 
