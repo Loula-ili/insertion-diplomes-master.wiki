@@ -42,17 +42,21 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 1. **Fiches formation de [Mon Master](https://www.monmaster.gouv.fr)**, qui affichent les indicateurs InserSup de chaque mention.
    - *Points forts :* source officielle, au niveau de la formation, au moment où l'étudiant choisit.
    - *À améliorer :* un seul chiffre, sans évolution dans le temps ni comparaison entre disciplines.
-2. **[Portail open data du MESR, jeu InserSup](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insersup)**.
-   - *Points forts :* données complètes, filtres par discipline et établissement.
-   - *À améliorer :* pensé pour des analystes. On ne voit pas la courbe de 6 à 30 mois et on ne peut pas comparer deux disciplines côte à côte.
+2. **[INSEE, fiche « Insertion des diplômés du supérieur »](https://www.insee.fr/fr/statistiques/8305530)** (Insee Références 2025), qui utilise aussi InserSup.
+   - *Points forts :* fiche transparente (champ, source, définitions, données en xlsx). Les barres partent de 0 sur une échelle commune, et des info-bulles donnent les valeurs exactes.
+   - *À améliorer :* les années sont codées par la couleur, donc on voit mal l'évolution. Les écarts entre disciplines et entre femmes et hommes sont seulement dans un long tableau. Il n'y a aucun filtre.
 3. **[Céreq, enquête Génération : débuts de carrière des diplômés de master](https://www.cereq.fr/en/diplomes-master-universitaire-insertion)**.
    - *Points forts :* analyse détaillée des trajectoires et des écarts entre disciplines.
    - *À améliorer :* document statique, génération 2017, pas d'interaction.
+4. **[Céreq, outil interactif « Insertion professionnelle après la fin des études »](https://cereq-data-visualisation.shinyapps.io/diplomes_6ans/)** (enquête Génération 2017).
+   - *Points forts :* page claire et sobre. Les sources et les définitions sont affichées et les données sont téléchargeables.
+   - *À améliorer :* un seul diplôme s'affiche à la fois, donc on ne peut pas comparer. Le bouton « 3 ans / 6 ans » remplace une vue par l'autre au lieu de montrer l'évolution. Il n'y a ni discipline, ni sexe.
 
 ## 5. Organisation du groupe
 
 - **Communication :** WhatsApp pour s'organiser, Discord pour travailler à distance, GitHub pour le code, le Wiki et le suivi des tâches (issues).
 - **Sessions de travail :** nous nous retrouvons régulièrement chez l'une ou l'autre ou à la bibliothèque. Entre ces séances, chacune avance de son côté.
+- **Choix techniques :** D3.js pour la visualisation, préparation des données en Python, site publié avec GitHub Pages.
 - **Rôles :** chacune code et participe à la conception.
 
 | | Ilicia | Yasmina |
