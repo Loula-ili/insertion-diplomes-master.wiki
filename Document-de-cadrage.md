@@ -88,7 +88,7 @@ Quand un étudiant de licence choisit son master, il sait rarement ce qui l'atte
 
 <img src="images/ilicia-etape3.jpg" alt="Étape 3 – Ce qu’on a, ce qu’on voudrait, ce qu’on peut calculer" width="330">
 
-<img src="images/ilicia-etape3-suite.jpg" alt="Étape 3 – Remarque sur l’idée 10 et conclusion" width="420">
+<img src="images/ilicia-etape3-conclusion.jpg" alt="Étape 3 – Conclusion" width="420">
 
 ### Étape 4 : Crazy 8s
 
