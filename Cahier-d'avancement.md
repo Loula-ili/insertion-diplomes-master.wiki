@@ -5,7 +5,7 @@ Groupe : Ilicia, Yasmina
 ## 13/11 – Lancement du projet
 - Constitution du groupe.
 
-## Fin novembre – Choix du sujet [à vérifier]
+## Fin novembre – Choix du sujet 
 - Sujet : que deviennent les diplômés de master ? Vitesse d'accès à un emploi stable selon les disciplines.
 - Jeux de données repérés : InserSup (MESR-SIES) et enquête Insertion professionnelle des diplômés de Master (MESR).
 
@@ -16,13 +16,13 @@ Groupe : Ilicia, Yasmina
 - Étape 4 : Crazy 8s, 8 variantes chacune des courbes d'insertion.
 - Étape 5 : 3 idées retenues : A (vue détail), B (départ et arrivée), C (carte de chaleur).
 
-## 01/12 – Dépôt GitHub créé, sujet validé [à vérifier]
+## 01/12 – Dépôt GitHub créé, sujet validé
 
 ## 08/12 → 13/12 – Document de cadrage
 - Publié sur le Wiki, avec les esquisses scannées et les maquettes A, B et C.
 - Vérification de la définition de l'« emploi stable » dans la note méthodologique InserSup : part des CDI et des emplois de la fonction publique parmi les diplômés salariés.
 
-## 16/12 – Retours du prof [à vérifier]
+## 16/12 – Retours du prof 
 - Être plus granulaires : comparer les grands domaines ne suffit pas. Un étudiant de licence informatique veut comparer les masters et les parcours de sa spécialité.
 - Garder A, B et C, et ajouter des petits multiples.
 - Aller jusqu'au niveau des parcours, au moins pour l'informatique (ID3D, Data Science, IA…), avec les données du Hcéres ou de la scolarité.
@@ -40,4 +40,3 @@ Groupe : Ilicia, Yasmina
 - Limite : le salaire d'un domaine est une moyenne des salaires médians des formations, donc une approximation.
 
 ## 18/12 – Peer-review et mail à la scolarité (issues #1 et #2, Yasmina)
-- [À compléter par Yasmina]
