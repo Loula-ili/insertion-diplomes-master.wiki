@@ -31,7 +31,7 @@ Groupe : Ilicia, Yasmina
 ## 17/12 – Nouvelle organisation et étape 0
 - Navigation en profondeur décidée : domaines → masters du domaine (petits multiples) → parcours du master Informatique → vue détail.
 - Bouton d'indicateur (emploi stable / emploi salarié / salaire), car en informatique l'emploi stable dépasse 85 % dès 6 mois pour presque tous les masters.
-- Création du squelette du projet avec l'aide de Claude : structure des fichiers, contrat des événements entre les vues, format des données. Une branche par personne (ilicia, yasmina), une issue GitHub par tâche, avec des milestones (06/01, 15/01, 22/01).
+- Création du squelette du projet: structure des fichiers, contrat des événements entre les vues, format des données. Une branche par personne (ilicia, yasmina), une issue GitHub par tâche, avec des milestones (06/01, 15/01, 22/01).
 
 ## 18/12 – Données (issue #3, Ilicia)
 - Script scripts/prepare_data.py : 313 masters de la promotion 2022 (édition InserSup 2026_S2), 4 domaines avec des moyennes pondérées par le nombre de sortants.
