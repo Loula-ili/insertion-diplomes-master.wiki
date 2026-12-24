@@ -39,4 +39,40 @@ Groupe : Ilicia, Yasmina
 - Les valeurs « nd » (moins de 20 diplômés) deviennent null : 24 masters n'ont aucune valeur.
 - Limite : le salaire d'un domaine est une moyenne des salaires médians des formations, donc une approximation.
 
-## 18/12 – Peer-review et mail à la scolarité (issues #1 et #2, Yasmina)
+## 18/12 – Peer-review (issue #1, Yasmina)
+- [À compléter par Yasmina : groupe relu, principales remarques, lien vers la peer-review.]
+
+## 18/12 → 24/12 – Mail à la scolarité (issue #2) : abandonné
+- Nous avons demandé à la scolarité les statistiques d'insertion du master Informatique par parcours, sans réponse.
+- Remplacé par des sources publiques (voir le niveau 3, issue #11).
+
+## 18/12 – Niveau 1 : les 4 domaines (issue #4, Ilicia)
+- Un petit graphique par domaine (courbe de 6 à 30 mois), tous à la même échelle (0 à 100 %) pour pouvoir les comparer, avec le seuil de 70 % en pointillés.
+- Bouton d'indicateur : emploi stable, emploi salarié ou salaire. Le salaire n'existe qu'à 18 mois : il est affiché en chiffre et en barre plutôt qu'en courbe.
+- Un clic sur un domaine ouvre ses masters.
+
+## 18/12 – Petits multiples, niveaux 2 et 3 (issue #5, Ilicia)
+- Niveau 2 : un mini-graphique par master du domaine choisi, à la même échelle, trié du plus grand au plus petit effectif. On affiche 12 masters, puis un bouton « voir plus » (il y a 106 masters en STS).
+- Avertissement pour les masters de moins de 50 diplômés ; case grisée « données non diffusées » pour les masters sans aucune valeur.
+- Info-bulle au survol avec la valeur exacte.
+- Réponse au retour du prof : les petits multiples permettent de comparer beaucoup de masters sans que les courbes se mélangent.
+
+## 24/12 – Vue C : carte de chaleur (issue #10, Ilicia)
+- Pour le domaine choisi : une ligne par master, une colonne par délai (6 à 30 mois).
+- Une seule couleur, du clair (faible) au foncé (élevé), avec la valeur écrite dans chaque case et un contour sur les cases à 70 % ou plus.
+- Un clic sur une ligne ouvre le détail du master.
+
+## 24/12 – Niveau 3 : le master Informatique en détail (issue #11, Ilicia)
+- InserSup ne descend pas au niveau des parcours, et la scolarité n'a pas répondu. Nous utilisons donc deux sources publiques :
+  - InserSup au niveau des établissements : le master Informatique dans 41 établissements (promo 2022, au moins 30 diplômés), en petits multiples, avec Lyon 1 mise en avant ;
+  - la fiche publique de l'OVE Lyon 1 (« Le devenir des diplômés de Master 2020 », à 30 mois) : les 6 parcours du master Informatique et leurs effectifs (Data science, ID3D, Informatique fondamentale, Intelligence artificielle, Systèmes réseaux infra virtuelles, Technologie de l'information et web), et les résultats de la mention (93,4 % en emploi hors poursuite d'études, 88,7 % en CDI, salaire médian de 2 400 €, 70,4 % travaillent en Auvergne-Rhône-Alpes).
+- Les données fictives des parcours sont supprimées.
+- Limites : la fiche OVE donne les effectifs par parcours, mais pas les résultats par parcours. Les deux sources ne se comparent pas directement : promo 2020 contre promo 2022, et le CDI de l'OVE est compté parmi les diplômés en emploi, alors que l'emploi stable d'InserSup est compté parmi les salariés.
+
+## Où en sont les retours du prof (24/12)
+- Plus de profondeur : domaines → masters → master Informatique par établissement. Fait.
+- Petits multiples : niveaux 2 et 3. Fait.
+- Garder A, B et C : C fait ; A et B en cours (Yasmina, #8 et #9).
+- Au moins l'informatique : niveau 3 avec la fiche des parcours de Lyon 1. Fait.
+- Hcéres : fiche dans la vue A, en cours (Yasmina, #12).
+- Scolarité : remplacée par les fiches publiques de l'OVE Lyon 1.
