@@ -69,6 +69,12 @@ Groupe : Ilicia, Yasmina
 - Les données fictives des parcours sont supprimées.
 - Limites : la fiche OVE donne les effectifs par parcours, mais pas les résultats par parcours. Les deux sources ne se comparent pas directement : promo 2020 contre promo 2022, et le CDI de l'OVE est compté parmi les diplômés en emploi, alors que l'emploi stable d'InserSup est compté parmi les salariés.
 
+## 25/12 – Vue A, vue B, navigation et fiche Hcéres (issues #7, #8, #9, #12, Yasmina)
+- Vue A : la courbe du master choisi en grand, avec le seuil de 70 % et le premier délai où il est atteint, la moyenne du domaine en pointillés et un menu pour comparer avec un autre master. Le salaire n'existe qu'à 18 mois, il est affiché en barres.
+- Vue B : pour chaque master, un trait relie la valeur à 6 mois et celle à 30 mois, et les masters sont triés par progression. Ceux de moins de 50 diplômés sont cachés, une case permet de les afficher.
+- Navigation : fil d'Ariane avec le nom complet du domaine, une seule barre pour l'indicateur et la vue, et un avertissement quand le master a moins de 50 diplômés.
+- Fiche Hcéres sous la vue A pour le master Informatique de Lyon 1 (campagne 2019-2020). Elle ne concerne que Lyon 1, alors que les courbes sont nationales.
+
 ## Où en sont les retours du prof (24/12)
 - Plus de profondeur : domaines → masters → master Informatique par établissement. Fait.
 - Petits multiples : niveaux 2 et 3. Fait.
